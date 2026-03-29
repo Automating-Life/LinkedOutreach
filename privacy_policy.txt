@@ -1,0 +1,24 @@
+Privacy Policy for LinkedOutreach
+Last updated: 2026-03-30
+
+LinkedOutreach is a Chrome browser extension that automates LinkedIn
+outreach by reading LinkedIn pages you actively visit.
+
+DATA COLLECTION
+We do not collect, transmit, or store any personal data on external
+servers. The extension does not communicate with any server outside
+of LinkedIn's own website.
+
+LOCAL STORAGE
+Your message template, keyword filter, and commenter queue are saved
+locally in Chrome's storage API on your device only. This data is
+never sent anywhere and can be cleared at any time via the Reset
+button or by uninstalling the extension.
+
+LINKEDIN DATA
+The extension reads publicly visible information on LinkedIn pages
+you navigate to (commenter names, profile URLs). This data is used
+solely to populate the local queue within your browser session.
+
+CONTACT
+For questions about this policy, contact: [your email here]
